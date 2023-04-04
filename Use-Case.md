@@ -1,4 +1,4 @@
-:baseball: NaNoom
+:baseball: NaNoom의 Use Case
 =============
 :one: User
 -------------
